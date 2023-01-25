@@ -1,7 +1,7 @@
 # Table of Contents
 1. [Sandra Antony](#sandra-antony)
 2. [Description](#Heading-2)
-3.
+
 
 # **Sandra Antony**
 **Welcome to my Portfolio!!**
