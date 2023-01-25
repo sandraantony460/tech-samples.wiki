@@ -1,11 +1,17 @@
-# Heading 1 
-Here is the beginning of the text 
+# Sandra Antony
+Technical Content Designer 
 
-| **Information type** | **Description** |
+| **Education** | **Subject** |
  --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| Bachelor's | Computer Science Engineering |
+| Master's | Business Information and Analytical Systems |
+
+| **Previous Experiences** | **Company** |
+ --- | ---
+| Technical Content Designer | TIBCO Ireland |
+| Business Analyst | TATA Consultancy Services |
+
+
 
 ![image](https://github.com/sandraantony460/tech-samples/blob/main/Agenda%20Creation.PNG)
 
