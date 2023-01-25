@@ -1,14 +1,10 @@
 # Table of Contents
 1. [Sandra Antony](#sandra-antony)
 2. [Description](#Heading-2)
+3.
 
 # **Sandra Antony**
 **Welcome to my Portfolio!!**
-
-
-
-
-
 
 
 | **Education** | **Subject** |
@@ -23,7 +19,7 @@
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=OOsjm4-JiSU&list=LL&index=35">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://img.youtube.com/vi/OOsjm4-JiSU/0.jpg" style="width:100%;">
       </a>
 </div>
 
