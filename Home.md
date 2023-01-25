@@ -1,5 +1,5 @@
-# Sandra Antony
-Technical Content Designer 
+# **Sandra Antony**
+**Welcome to my Portfolio!!**
 
 | **Education** | **Subject** |
  --- | ---
@@ -15,7 +15,7 @@ Technical Content Designer
 
 ![image](https://github.com/sandraantony460/tech-samples/blob/main/Agenda%20Creation.PNG)
 
-[sandraantony460@gmail.com](mailto:sandraantony460@gmail.com)
+Email me @ : [sandraantony460@gmail.com](mailto:sandraantony460@gmail.com)
 
 ## Heading 2
 ### Heading 3
